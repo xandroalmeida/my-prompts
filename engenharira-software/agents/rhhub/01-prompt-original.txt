@@ -1,0 +1,8 @@
+Melhore este prompt que tem como objetivo instruir um agente de IA a analizar um projeto de software e produzir um documento com informações e orientação sobre a nossa plataforma rhhub. é uma base de código relativamente complexa, e quero um resultado que facilite os agentes de IA produzirem um excelente resultado 
+
+==PROMPT ORIGINAL
+neste diretório você vai encontra dois projetos que compoem a plataforma do rhhub, uma é o frontend e outro é o
+  backend. Quero que você analise cuidadosamente os dois projetos, a maneira como se integram, as tecnologias,
+  arquitetura e tecnologias envolvidas. Você vai produzir um documento chamado AGENTS.md com o resultado desta analise.
+  Este documento deve estar bem estruturado e tem como objetivo orientar os engenehiros de software a desenvolver novas
+  funcionalidades na plataforma ou corrigir bugs
